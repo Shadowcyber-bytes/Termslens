@@ -40,5 +40,81 @@
             <div class="hero-art" aria-label="Illustration of a clear document review"> 
                 <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
                 <div class="spark spark-one">✦</div><div class="spark spark-two">✦</div>
-                <div
-            
+                <div class="doc-card">
+                    <div class="doc-top"><span class="doc-icon">▤</span><span class="doc-tag">PRIVACY POLICY</span><span class="doc-dots">•••</span></div>
+                    <div class="doc-title-line"></div>
+                    <div class="doc-line long"></div><div class="doc-line medium"></div><div class="doc-line short"></div>
+                    <div class="doc-highlight"><<span class="highlight-dot"></span><span class="doc-line highlight-line"></span><span class="doc-line highlight-line small"></span></div>
+                    <div class="doc-line medium"></div><div class="doc-line long"></div>
+          <div class="doc-highlight highlight-lilac"><span class="highlight-dot"></span><span class="doc-line highlight-line"></span><span class="doc-line highlight-line small"></span></div>
+          <div class="doc-line short"></div>
+        </div>
+        <div class="floating-note note-top"><span class="note-icon purple">✦</span><span><b>Plain English</b><small>Clear, simple explanations</small></span></div>
+        <div class="floating-note note-bottom"><span class="risk-pip"></span><span><b>Worth a closer look</b><small>Data may be shared</small></span></div>
+        <div class="art-glow"></div>
+      </div>
+    </section>
+
+    <section class="proof-row" aria-label="Product principles">
+      <div><span class="proof-icon">✳</span> Clear, not complicated</div>
+      <div><span class="proof-icon">◈</span> Original clauses included</div>
+      <div><span class="proof-icon">⌑</span> Your text stays yours</div>
+    </section>
+
+    <section class="analyzer-section" id="analyzer">
+      <div class="section-heading">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR DOCUMENT, DECODED</div>
+        <h2>Start with the fine print.</h2>
+        <p>Paste a section of terms or a privacy policy to try the interactive demo.</p>
+      </div>
+      <div class="analyzer-card">
+        <div class="input-panel">
+          <div class="input-heading"><div><span class="step-number">01</span><h3>Add your text</h3></div><span class="privacy-pill"><span>●</span> Stays in your browser</span></div>
+          <label class="sr-only" for="terms-input">Terms and conditions text</label>
+          <textarea id="terms-input" placeholder="Paste a section of Terms &amp; Conditions or a Privacy Policy here…" spellcheck="false"></textarea>
+          <div class="input-footer"><span id="char-count">0 characters</span><button class="example-button" id="example-button" type="button">Try sample text <span aria-hidden="true">↗</span></button></div>
+          <button class="button button-primary analyze-button" id="analyze-button" type="button">Review this text <span aria-hidden="true">→</span></button>
+          <p class="demo-note">This frontend demo uses simple phrase matching—not AI or legal advice. Your text isn’t sent anywhere.</p>
+          <p class="error-message" id="error-message" role="alert" hidden>Please paste some text first, or load the sample.</p>
+        </div>
+        <aside class="preview-panel">
+          <div class="preview-badge"><span class="preview-spark">✦</span> YOUR REVIEW, AT A GLANCE</div>
+          <h3>A little more<br>peace of mind.</h3>
+          <p>Get a clearer view of the clauses that may deserve a closer read.</p>
+          <div class="preview-list">
+            <div><span class="list-icon lilac">⌁</span><span><b>Data &amp; privacy</b><small>What’s collected and shared</small></span><span class="list-arrow">↗</span></div>
+            <div><span class="list-icon blue">↻</span><span><b>Payments &amp; renewal</b><small>Subscriptions and cancellation</small></span><span class="list-arrow">↗</span></div>
+            <div><span class="list-icon peach">◎</span><span><b>Your account &amp; content</b><small>Suspension, deletion, and licences</small></span><span class="list-arrow">↗</span></div>
+          </div>
+          <div class="preview-foot"><span>✦</span> Understand first. Decide for yourself.</div>
+        </aside>
+      </div>
+      <div class="results" id="results" hidden aria-live="polite">
+        <div class="results-header">
+          <div><div class="eyebrow"><span class="eyebrow-dot"></span> YOUR TEXT REVIEWED</div><h2>Here’s what stood out.</h2></div>
+          <button class="reset-button" id="reset-button" type="button">↺ Review another text</button>
+        </div>
+        <div class="results-disclaimer"><span>ⓘ</span><p>This is a basic demo, not legal advice. It only flags phrases it recognizes; it may miss important clauses. A missing match does not mean a document or service is safe.</p></div>
+        <div class="findings-grid" id="findings-grid"></div>
+        <div class="questions-card"><span class="question-icon">?</span><div><h3>Questions to consider</h3><ul id="questions-list"></ul></div></div>
+      </div>
+    </section>
+
+    <section class="how-section" id="how-it-works">
+      <div class="section-heading">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> SIMPLE BY DESIGN</div>
+        <h2>Clarity in three steps.</h2>
+        <p>No legal dictionary required.</p>
+      </div>
+      <div class="steps-grid">
+        <article class="step-card"><div class="step-visual visual-one"><span class="mini-paper">▤</span><span class="mini-plus">+</span></div><span class="step-label">01 / ADD</span><h3>Bring the fine print</h3><p>Paste the terms or policy you want to understand. Nothing is uploaded.</p></article>
+        <article class="step-card"><div class="step-visual visual-two"><span class="scan-ring">⌕</span><span class="scan-star">✦</span></div><span class="step-label">02 / REVIEW</span><h3>Spot what matters</h3><p>See relevant clauses alongside a plain-language explanation.</p></article>
+        <article class="step-card"><div class="step-visual visual-three"><span class="check-orbit">✓</span><span class="tiny-spark">✦</span></div><span class="step-label">03 / DECIDE</span><h3>Make your own call</h3><p>Use the findings and questions to decide what feels right for you.</p></article>
+      </div>
+    </section>
+    <section class="bottom-cta" id="about"><div class="cta-orb">✦</div><div><span class="eyebrow">A BETTER WAY TO SAY “I AGREE”</span><h2>The fine print doesn’t have to be a mystery.</h2><p>Take a moment. Understand more. Choose for yourself.</p></div><a class="button button-white" href="#analyzer">Try TermsLens <span aria-hidden="true">→</span></a></section>
+  </main>
+  <footer class="site-footer"><a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 3 27 7v8c0 7.1-4.7 12.2-11 14-6.3-1.8-11-6.9-11-14V7l11-4Z"/><path d="m11 16 3.2 3.2L21.5 12"/></svg></span><span>terms<span class="brand-light">lens</span></span></a><span>Understand the terms. Make your own call.</span><span>© 2026 TermsLens · Not legal advice</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
